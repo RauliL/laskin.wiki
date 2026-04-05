@@ -80,5 +80,5 @@ Example of simple variable definition:
 And function definition:
 
 ```
-( ( "Hello, World" . ) 3 times ) -> say-hello-3-times
+( "Hello, World" . ) -> say-hello
 ```
