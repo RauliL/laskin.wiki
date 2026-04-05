@@ -71,7 +71,15 @@ For example:
 
 # Quotes
 
-TODO: Describe what quotes are and how they are constructed here.
+An quote is code enclosed between `(` and `)` characters that can be called, stored into data stack or defined as variable. In other programming languages they would be called [functions](https://en.wikipedia.org/wiki/Function_(computer_programming)). But because Laskin is a stack based language, unlike in many other programming languages you cannot pass arguments to them but they instead operate on the data stack and dictionary just like any other piece of code.
+
+For example:
+
+```
+( "Hello, World!" . )
+```
+
+Would create a quote that has string literal `"Hello, World!"` and symbol `.` in it.
 
 # Definitions
 
