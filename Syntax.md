@@ -75,7 +75,7 @@ TODO: Describe what quotes are and how they are constructed here.
 
 # Definitions
 
-Definitions can be used to place items in the _dictionary_ of execution context. They are closest equivalent of [variables](https://en.wikipedia.org/wiki/Variable_(high-level_programming_language)) found in other programming languages. If an quote is placed into dictionary, it will be automatically called when searched from the dictionary, making it an function definition.
+Definitions can be used to place items in the _dictionary_ of execution context. They are closest equivalent of [variables](https://en.wikipedia.org/wiki/Variable_(high-level_programming_language)) found in other programming languages. If an quote is placed into dictionary, it will be automatically called when searched from the dictionary, making it an function definition. Definition consists from an value followed by `->` symbol and name of the definition.
 
 Example of simple variable definition:
 
