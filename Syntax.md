@@ -39,7 +39,7 @@ TODO: Describe string literal syntax here.
 
 # Vector literals
 
-TODO: Describe vector literal syntax here.
+Vector is one dimensional [array](https://en.wikipedia.org/wiki/Array_(data_structure)) data structure that contains comma separated elements based between `[` and `]` characters.
 
 For example a vector of numbers:
 
@@ -61,7 +61,13 @@ Vector of mixed data:
 
 # Record literals
 
-TODO: Describe record literal syntax here.
+Record is an [hash table](https://en.wikipedia.org/wiki/Hash_table) data structure consisting from pairs of properties where the key is a string and value can be any data. Keys are separated from values with colon, properties are separated from each other with comma and all properties are placed inside `{` and `}` characters.
+
+For example:
+
+```
+{ "a": 1, "b": 2, "c": 3 }
+```
 
 # Quotes
 
@@ -69,7 +75,7 @@ TODO: Describe what quotes are and how they are constructed here.
 
 # Definitions
 
-TODO: Describe definitions and how they are used here.
+Definitions can be used to place items in the _dictionary_ of execution context. They are closest equivalent of [variables](https://en.wikipedia.org/wiki/Variable_(high-level_programming_language)) found in other programming languages. If an quote is placed into dictionary, it will be automatically called when searched from the dictionary, making it an function definition.
 
 Example of simple variable definition:
 
