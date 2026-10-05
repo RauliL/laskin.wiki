@@ -35,7 +35,19 @@ TODO: Describe symbols here and how they are converted into numbers when they se
 
 # Strings
 
-TODO: Describe string literal syntax here.
+String literals are Unicode text values written between matching double quotes (`"..."`) or single quotes (`'...'`). Either quote style works; the closing quote must match the opening one.
+
+Inside a string, a backslash starts an escape sequence. Supported escapes are `\b` (backspace), `\t` (tab), `\n` (newline), `\f` (form feed), `\r` (carriage return), `\"`, `\'`, `\\`, `\/`, and `\uXXXX` (a Unicode code point given as four hexadecimal digits). Any other escape is a syntax error. Unterminated strings are also rejected.
+
+Examples:
+
+```
+"hello"
+'world'
+"line\nbreak"
+"quote: \"ok\""
+'\u0041'   # letter A
+```
 
 # Vector literals
 
