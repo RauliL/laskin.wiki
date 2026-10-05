@@ -2,7 +2,39 @@ TODO: Describe syntax of Laskin language here.
 
 # Symbols
 
-TODO: Describe symbols here and how they are converted into numbers when they seem to contain numerical data.
+Symbols in Laskin are bare names used to look up words in the dictionary. Syntactically, a symbol is a run of graphic Unicode characters that are not separators: `[`, `]`, `(`, `)`, `{`, `}`, `,`, or `"`. Symbols are not quoted; they are delimited by whitespace, comments, or those separators.
+
+When a symbol is executed, Laskin looks it up in the dictionary (preferring a type-specialized name like `number:+` when the top of the stack has a matching type, then the plain name). If the entry is a quote, it is called; otherwise its value is pushed. Unknown symbols raise a name error.
+
+Some token forms that look like symbols are handled specially: `true` and `false` are boolean literals, number/date/time forms become those literals, and `->` name defines name from the value on top of the stack.
+
+Examples:
+
+```
++
+dup
+foo
+string:length
+-> greet
+```
+
+# Number literals
+
+Number literals in Laskin are decimal numeric values pushed onto the stack. They may begin with an optional `+` or `-`, followed by one or more digits. An optional fractional part uses a `.` and more digits (forms like `.5` are not allowed). Underscores may separate digits for readability (`1_000_000`), but not at the ends or next to the decimal point.
+
+A literal may end with a measurement unit: length (`mm`, `cm`, `m`, `km`), mass (`mg`, `g`, `kg`), or time (`ms`, `s`, `min`, `h`, `d`). The special form `-inf` is also recognized as negative infinity. Numbers are arbitrary-precision decimals.
+
+Examples:
+
+```
+42
+-3.14
++1_000_000
+15km
+-5min
+1.5km
+-inf
+```
 
 ## Supported measurement units
 
