@@ -1,4 +1,6 @@
-TODO: Describe syntax of Laskin language here.
+Laskin is a stack-based language written in reverse Polish notation: values are pushed onto a data stack, and words operate on that stack. Source is UTF-8 text; tokens are separated by whitespace, and `#` starts a line comment that runs to the end of the line.
+
+Programs are sequences of literals and symbols. Literals (numbers, strings, booleans, vectors, records, and quotes) push values; symbols look up words in the dictionary and either call them or push their value. Quotes are written in parentheses (`( ... )`) and can be bound to names with `->`, as in `( dup * ) -> square`.
 
 # Symbols
 
